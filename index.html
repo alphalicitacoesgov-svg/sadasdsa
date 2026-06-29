@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mapa do Brasil — Estados</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Mapa do Brasil</h1>
+    <p class="subtitle">Estados coloridos por região — clique para ver os detalhes</p>
+  </header>
+
+  <main class="layout">
+    <section class="map-wrap">
+      <div id="map" class="map" aria-label="Mapa interativo dos estados do Brasil"></div>
+
+      <div class="legend" id="legend"></div>
+    </section>
+
+    <aside class="panel" id="panel">
+      <div class="panel-empty" id="panelEmpty">
+        <div class="panel-icon">🗺️</div>
+        <p>Selecione um estado no mapa para ver as informações.</p>
+      </div>
+      <div class="panel-content" id="panelContent" hidden>
+        <span class="panel-uf" id="panelUf"></span>
+        <h2 id="panelName"></h2>
+        <span class="panel-region" id="panelRegion"></span>
+        <dl class="panel-details">
+          <div><dt>Capital</dt><dd id="panelCapital"></dd></div>
+          <div><dt>Região</dt><dd id="panelRegionFull"></dd></div>
+          <div><dt>Sigla</dt><dd id="panelUf2"></dd></div>
+        </dl>
+      </div>
+    </aside>
+  </main>
+
+  <script src="map.js"></script>
+</body>
+</html>
